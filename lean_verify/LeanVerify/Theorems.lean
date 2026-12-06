@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms dragonfly_titan_rotor_reentrancy_blocked
+#print axioms dragonfly_titan_rotor_underpaid_rejected
+#print axioms dragonfly_titan_rotor_zero_owner_rejected
+#print axioms dragonfly_titan_rotor_mint_preserves_cap
+#print axioms dragonfly_titan_rotor_mint_conserves_supply_diff
+end LeanVerify
